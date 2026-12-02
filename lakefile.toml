@@ -1,0 +1,12 @@
+name = "GradeSound"
+defaultTargets = ["GradeSound", "Paper"]
+
+[leanOptions]
+pp.unicode.fun = true
+linter.unusedSimpArgs = false
+
+[[lean_lib]]
+name = "GradeSound"
+
+[[lean_lib]]
+name = "Paper"
